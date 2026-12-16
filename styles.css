@@ -1913,3 +1913,9 @@ dialog.lightbox.is-single .lb-nav, dialog.lightbox.is-single .lb-count { display
   .lb-bar { padding: 0 64px; gap: 10px; font-size: .7rem; }
   .lb-hint { display: none; }
 }
+/* Lambi screens: project ke andar upar se cropped dikhao, click par poori khulti hai */
+.modal-inner-content .shot img {
+  max-height: 420px;
+  object-fit: cover;
+  object-position: top;
+}
