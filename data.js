@@ -44,6 +44,7 @@ window.PORTFOLIO = {
       status: 'Currently Designing', figmaUrl: 'https://www.figma.com/design/VVouue9YsKWUdrsPElWHzL/Styra?node-id=277-369&t=6pqRjxxdOKn1RMUb-1', prototypeUrl: '',
       description: 'An ongoing UI/UX design project. These are the screens designed so far — more will be added as the work continues.',
       images: [ // add or remove entries as you design more screens
+        { src: 'screen-04.png', label: 'Onboarding' },
         { src: 'screen-01.png', label: 'Screen 01' },
         { src: 'screen-02.png', label: 'Screen 02' },
         { src: 'screen-03.png', label: 'Screen 03' }
