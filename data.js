@@ -74,7 +74,7 @@ window.PORTFOLIO = {
       ]
     },
     {
-      id: 'haveli', layout: 'flow', folder: 'haveli',
+      id: 'haveli', layout: 'flow', folder: 'haveli', loopCrop: true,,
       title: 'Haveli', category: 'UI/UX Design', tools: ['Figma'],
       status: '6 Screens', figmaUrl: 'https://www.figma.com/design/Q9Ue0D7F8W5Dnlhx5NVwKN/design?node-id=2336-3708&t=CAnYXxA9Gh3WkRoE-1', prototypeUrl: '',
       description: 'A UI/UX design for a restaurant ordering experience, covering the home screen, menu, item details, cart, checkout and order confirmation.',
