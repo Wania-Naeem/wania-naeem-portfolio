@@ -379,7 +379,8 @@
     const wrap = $('#screensLoop'), track = $('#screensTrack'); if (!wrap || !track) return;
     const P = window.PORTFOLIO;
     const srcs = [...(P.marquee || []).map(f => `assets/marquee/${f}`),
-      ...PROJECTS.flatMap(p => p.images.map(i => `assets/projects/${p.folder}/${i.src}`))];
+      ...PROJECTS.filter(p => p.loop !== false).flatMap(p => p.images.map(i => `assets/projects/${p.folder}/${i.src}`))];
+    const cropDirs = PROJECTS.filter(p => p.loopCrop).map(p => `assets/projects/${p.folder}/`);
     const test = (s) => new Promise(r => { const im = new Image(); im.onload = () => r({ s, ratio: (im.naturalWidth / im.naturalHeight) || 1 }); im.onerror = () => r(null); im.src = s; });
     Promise.all(srcs.map(test)).then(list => {
       const ok = list.filter(Boolean); if (!ok.length) return;
