@@ -1921,5 +1921,5 @@ dialog.lightbox.is-single .lb-nav, dialog.lightbox.is-single .lb-count { display
 }
 /* Haveli: lambi desktop screens ko card preview mein barabar size ke crops mein dikhao */
 .project-media-wrap:has(img[src*="/haveli/"]) .cover-strip { align-items: center; }
-.project-media-wrap:has(img[src*="/haveli/"]) .cover-strip .shot { flex: 1 1 0; width: auto; height: auto; max-height: 100%; aspect-ratio: 1 / 1; }
+.project-media-wrap:has(img[src*="/haveli/"]) .cover-strip .shot { flex: 1 1 0; width: auto; height: auto; max-height: 100%; aspect-ratio: 3 / 4; }
 .project-media-wrap:has(img[src*="/haveli/"]) .cover-strip .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
