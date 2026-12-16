@@ -72,19 +72,16 @@ window.PORTFOLIO = {
         { src: '03-virtual-reality.png', label: 'Virtual Reality' },
         { src: '04-download-app.png', label: 'Download App' }
       ]
-    },
+    }
+    ,
     {
-      id: 'haveli', layout: 'flow', folder: 'haveli', loopCrop: true,,
+      id: 'haveli', layout: 'flow', folder: 'haveli', loopCrop: true,
       title: 'Haveli', category: 'UI/UX Design', tools: ['Figma'],
       status: '6 Screens', figmaUrl: 'https://www.figma.com/design/Q9Ue0D7F8W5Dnlhx5NVwKN/design?node-id=2336-3708&t=CAnYXxA9Gh3WkRoE-1', prototypeUrl: '',
       description: 'A UI/UX design for a restaurant ordering experience, covering the home screen, menu, item details, cart, checkout and order confirmation.',
       images: [
-        { src: '01-home.png', label: 'Home' },
-        { src: '02-menu-grid.png', label: 'Menu Grid' },
-        { src: '03-item-detail.png', label: 'Item Detail' },
-        { src: '04-cart.png', label: 'Cart' },
-        { src: '05-checkout.png', label: 'Checkout' },
-        { src: '06-confirmation.png', label: 'Confirmation' }
+        { src: '01-home.png', label: 'Home' },{ src: '02-menu-grid.png', label: 'Menu Grid' },{ src: '03-item-detail.png', label: 'Item Detail' },
+        { src: '04-cart.png', label: 'Cart' },{ src: '05-checkout.png', label: 'Checkout' },{ src: '06-confirmation.png', label: 'Confirmation' }
       ]
     }
   ],

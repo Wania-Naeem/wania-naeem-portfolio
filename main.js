@@ -380,11 +380,11 @@
     const P = window.PORTFOLIO;
     const srcs = [...(P.marquee || []).map(f => `assets/marquee/${f}`),
       ...PROJECTS.filter(p => p.loop !== false).flatMap(p => p.images.map(i => `assets/projects/${p.folder}/${i.src}`))];
-    const cropDirs = PROJECTS.filter(p => p.loopCrop).map(p => `assets/projects/${p.folder}/`);
+    const cropDirs = PROJECTS.filter(p => p.loopCrop).map(p => `assets/projects/${p.folder}/`);   // lambi screens: barabar crop
     const test = (s) => new Promise(r => { const im = new Image(); im.onload = () => r({ s, ratio: (im.naturalWidth / im.naturalHeight) || 1 }); im.onerror = () => r(null); im.src = s; });
     Promise.all(srcs.map(test)).then(list => {
       const ok = list.filter(Boolean); if (!ok.length) return;
-            const item = (o) => { const crop = cropDirs.some(d => o.s.startsWith(d)); return `<div class="screens-item" style="aspect-ratio:${crop ? '0.8' : o.ratio.toFixed(4)}"><img src="${E(o.s)}" alt="" loading="lazy" draggable="false"${crop ? ' style="object-fit:cover;object-position:top"' : ''}></div>`; };
+      const item = (o) => { const crop = cropDirs.some(d => o.s.startsWith(d)); return `<div class="screens-item" style="aspect-ratio:${crop ? '0.8' : o.ratio.toFixed(4)}"><img src="${E(o.s)}" alt="" loading="lazy" draggable="false"${crop ? ' style="object-fit:cover;object-position:top"' : ''}></div>`; };
       const set = ok.map(item).join('');
       track.innerHTML = set; wrap.hidden = false;
       const gap = parseFloat(getComputedStyle(track).columnGap) || 24;
